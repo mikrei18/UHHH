@@ -1,0 +1,3 @@
+[gd_scene format=3 uid="uid://bhvbiascx4tmm"]
+
+[node name="CSGBox3D" type="CSGBox3D"]
